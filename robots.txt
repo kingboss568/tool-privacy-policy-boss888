@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://privacy.boss888.net/sitemap.xml
