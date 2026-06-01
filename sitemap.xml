@@ -1,8 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://privacy.boss888.net/</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
+  <url><loc>https://privacy.boss888.net/</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://privacy.boss888.net/tool/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://privacy.boss888.net/workspace/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://privacy.boss888.net/templates/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://privacy.boss888.net/reports/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://privacy.boss888.net/library/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://privacy.boss888.net/examples/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://privacy.boss888.net/checklists/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://privacy.boss888.net/integrations/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://privacy.boss888.net/settings/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://privacy.boss888.net/plans/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://privacy.boss888.net/faq/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://privacy.boss888.net/privacy/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
 </urlset>
